@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self';">
+<title>Dear Nobody.</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Dear Nobody.</h1>
+<p class="tagline">To whom it doesn't concern.</p>
+
+<div class="paper" id="paper">
+    <textarea
+        id="letter"
+        aria-label="Your private letter"
+        placeholder="whatever comes to mind..."
+        spellcheck="false"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+    ></textarea>
+</div>
+
+<button id="releaseButton">let it go.</button>
+
+<p id="message" aria-live="polite"></p>
+
+<footer>
+    No recipient. No audience. No saved entries.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

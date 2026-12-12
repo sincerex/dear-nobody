@@ -1,0 +1,98 @@
+@font-face {
+    font-family: "Nothing You Could Do";
+    src: url("Nothing_You_Could_Do/NothingYouCouldDo-Regular.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #d1cfcc;
+    color: #242424;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+textarea {
+    width: 100%;
+    height: 440px;
+    padding: 30px;
+    background: #e8a5c7;
+    color: #242424;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: "Nothing You Could Do", cursive;
+    font-size: 22px;
+    line-height: 1.8;
+    box-shadow: 3px 5px 15px #00000015;
+}
+
+textarea::placeholder {
+    color: #876476;
+}
+
+.paper {
+    width: 100%;
+    max-width: 650px;
+    transition: opacity 1.2s, transform 1.2s;
+}
+
+.release {
+    opacity: 0;
+    transform: translateY(-100px) rotate(-8deg) scale(0.2);
+    pointer-events: none;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #777;
+    padding: 12px 25px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 25px;
+    color: #242424;
+}
+
+button:hover {
+    background: #242424;
+    color: #e8a5c7;
+}
+
+footer {
+    font-size: 12px;
+    color: #666;
+    margin-top: 30px;
+    text-align: center;
+}
+
+#message {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #555;
+}
+
+textarea:focus-visible, button:focus-visible {
+    outline: 2px solid #555;
+    outline-offset: 3px;
+}
